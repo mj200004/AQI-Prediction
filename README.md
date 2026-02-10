@@ -1,6 +1,7 @@
 # AQI-Prediction
-• Developed a 17-class Flower Image Classification model using Transfer Learning (InceptionV3) on 1,828 training images.
 
-• Achieved 96.33% training accuracy and 96.05% validation accuracy after 50 epochs using fine-tuned InceptionV3 with data augmentation.
+• Developed a K-Means clustering model (RFM-based) for AQI segmentation, achieving 55.07% accuracy on 6,219 samples (best at K=2).
 
-• Implemented advanced training strategies including data augmentation, Batch Normalization, Dropout, and learning rate scheduling to improve model generalization and performance.
+• Evaluated clustering performance across K=2–7 and identified optimal K using Elbow Method and KneeLocator, with highest accuracy of 55.07%.
+
+• Implemented unsupervised learning for air quality classification and validated clusters against median AQI-based ground truth labels.
