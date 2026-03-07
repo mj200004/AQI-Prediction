@@ -1,0 +1,10 @@
+# AQI Prediction Project Requirements
+# Code developed by: Moupriyo Jana
+# Last updated: 2025
+
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+scikit-learn>=1.2.0
+kneed>=0.8.0
+jupyter>=1.0.0
